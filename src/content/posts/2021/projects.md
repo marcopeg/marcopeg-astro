@@ -28,7 +28,7 @@ Node/React ecosystem that helps you focus on **developing features** and bring v
 
 Fetchq is a Postgres-based queue service. It’s a task scheduler that handles parallel queue processing and can scale from a tiny ~20Mb RAM development instance to a big scraping project with more than 100 servers working in parallel.
 
-[More details on fetchq.com](https://fetchq.com/)
+[FetchQ documentation (historical snapshot)](https://github.com/fetchq/gitbook/blob/master/src/SUMMARY.md)
 
 * * *
 
